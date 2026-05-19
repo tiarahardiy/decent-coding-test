@@ -1,0 +1,6 @@
+{
+  "name": "Monis Workspace Builder",
+  "description": "Visualize and rent high-end office equipment for your Bali workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
